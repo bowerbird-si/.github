@@ -10,4 +10,6 @@ Laravel for Go: ports of PHP packages, tested against the PHP originals, and a f
 are at [oss.bowerbird.si](https://oss.bowerbird.si), and the standards every package follows are in
 [package-kit](https://github.com/bowerbird-si/package-kit). Community packages, not affiliated with Laravel.
 
+**Community:** questions, help and ideas on [Discord](https://bowerbird.si/community).
+
 **Security:** report vulnerabilities privately through the affected repository's Security tab.
